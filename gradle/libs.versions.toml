@@ -4,9 +4,9 @@
 adam = "0.5.10" # https://github.com/Malinskiy/adam
 jmdns = "3.6.3" # https://github.com/jmdns/jmdns
 kotlin = "2.4.21" # https://github.com/JetBrains/kotlin
-agp = "9.4.1" # https://developer.android.com/build/releases/gradle-plugin
-kotlinxBrowser = "0.5.0" # https://github.com/Kotlin/kotlinx-browser
-ksp = "2.3.12" # https://github.com/google/ksp
+agp = "9.5.3" # https://developer.android.com/build/releases/gradle-plugin
+kotlinxBrowser = "0.6.1" # https://github.com/Kotlin/kotlinx-browser
+ksp = "2.3.14" # https://github.com/google/ksp
 
 # Logging
 kermit = "2.2.0" # https://github.com/touchlab/Kermit
@@ -21,7 +21,7 @@ dokka = "2.2.0" # https://github.com/Kotlin/dokka
 lyricist = "1.9.0" # https://github.com/adrielcafe/lyricist
 
 # Networking
-ktor = "3.6.0" # https://github.com/ktorio/ktor
+ktor = "3.6.2" # https://github.com/ktorio/ktor
 
 # Compose
 compose = "1.12.1" # https://github.com/JetBrains/compose-multiplatform
@@ -32,7 +32,7 @@ koin = "4.2.2" # https://github.com/InsertKoinIO/koin
 # KotlinX
 kotlinx-coroutines = "1.11.0" # https://github.com/Kotlin/kotlinx.coroutines
 kotlinx-datetime = "0.8.0" # https://github.com/Kotlin/kotlinx-datetime
-kotlinx-serialization = "1.11.0" # https://github.com/Kotlin/kotlinx.serialization
+kotlinx-serialization = "1.13.0" # https://github.com/Kotlin/kotlinx.serialization
 
 # AndroidX
 lifecycle = "2.10.0" # https://developer.android.com/jetpack/androidx/releases/lifecycle
