@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:mockzilla/mockzilla.dart';
 import 'package:mockzilla_example/engine/feature/packages/models.dart';
 import 'package:mockzilla_example/engine/feature/packages/packages_client.dart';
