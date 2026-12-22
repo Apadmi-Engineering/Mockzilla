@@ -24,7 +24,7 @@ if (flutterVersionName == null) {
 android {
     namespace "com.apadmi.example"
     //This can return back to the flutter version when the next SDK version supports android 37
-    compileSdk Math.max(flutter.compileSdkVersion, 37)
+    compileSdk 37
     ndkVersion flutter.ndkVersion
 
     compileOptions {
@@ -42,7 +42,7 @@ android {
         // For more information, see: https://docs.flutter.dev/deployment/android#reviewing-the-gradle-build-configuration.
         minSdkVersion flutter.minSdkVersion
         //This can return back to the flutter version when the next SDK version supports android 37
-        targetSdkVersion Math.max(flutter.targetSdkVersion, 37)
+        targetSdkVersion 37
         versionCode flutterVersionCode.toInteger()
         versionName flutterVersionName
     }

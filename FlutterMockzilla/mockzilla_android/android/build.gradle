@@ -33,7 +33,7 @@ android {
     }
 
     //This can return back to the flutter version when the next SDK version supports android 37
-    compileSdkVersion Math.max(flutter.compileSdkVersion, 37)
+    compileSdkVersion 37
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_21
