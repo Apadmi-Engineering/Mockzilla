@@ -44,6 +44,27 @@ class LocalMockIntegrationTests {
     }
 
     @Test
+    fun `GET local-mock - query string - is included in the uri`() =
+        runIntegrationTest(MockzillaConfig.Builder()
+            .setPort(0)  // Port determined at runtime
+            .setDelayMillis(0)
+            .addEndpoint(EndpointConfiguration.Builder("my-id")
+                .setPatternMatcher { uri.substringBefore('?').endsWith("test/my-id") }
+                .setDefaultHandler { MockzillaHttpResponse(body = uri) }
+            )
+            .build()
+        ) { params, _ ->
+            /* Run Test */
+            val response = HttpClient().get("${params.mockBaseUrl}/test/my-id?q=a%20b&y=2")
+
+            /* Verify */
+            assertEquals(
+                "/local-mock/test/my-id?q=a%20b&y=2",
+                response.bodyAsText()
+            )
+        }
+
+    @Test
     fun `GET local-mock - trailing slash - returns as expected`() =
         runIntegrationTest(MockzillaConfig.Builder()
             .setPort(0)  // Port determined at runtime
