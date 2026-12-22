@@ -34,7 +34,7 @@ apply plugin: "com.android.library"
 android {
     namespace = "com.example.mockzilla_mobile_ui"
 
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_21

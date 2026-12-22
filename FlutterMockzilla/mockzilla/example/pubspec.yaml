@@ -23,6 +23,7 @@ dependencies:
   retrofit: ^4.0.3
   dio: ^5.11.0
   logger: ^2.4.0
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:
