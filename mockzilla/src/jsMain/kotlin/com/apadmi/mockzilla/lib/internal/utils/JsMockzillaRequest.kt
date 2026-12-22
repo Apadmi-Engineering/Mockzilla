@@ -16,7 +16,7 @@ import kotlinx.coroutines.sync.withLock
 public class JsMockzillaRequest(private val jsRequest: JsRequest) : MockzillaHttpRequest {
     private val lock = Mutex()
     private var bodyCache: String? = null
-    override val uri: String = Url(jsRequest.url).encodedPath
+    override val uri: String = Url(jsRequest.url).encodedPathAndQuery
     override val headers: Map<String, String> = run {
         // The kotlin typedef of headers seems to be missing the iterator
         val dynamicHeaders: dynamic = jsRequest.headers
